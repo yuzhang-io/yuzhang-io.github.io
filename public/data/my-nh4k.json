@@ -99,8 +99,8 @@
     },
     {
       "name": "Jackson",
-      "climbed": false,
-      "date": null
+      "climbed": true,
+      "date": "2026-10-04"
     },
     {
       "name": "Jefferson",
