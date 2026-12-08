@@ -14,3 +14,26 @@
 .hero-panel {
   background-color: var(--hero-ink);
 }
+
+/* ---------------------------------------------------------------------------
+   Scrollbars.
+
+   Without a color-scheme the browser draws its default light scrollbars, which
+   on Windows show up as white bars on the dark theme (peaks list, gallery
+   filmstrip). Declare both schemes so native controls follow the theme, and
+   use thin, low-contrast thumbs that sit inside the cards.
+--------------------------------------------------------------------------- */
+:root {
+  color-scheme: light dark;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: rgb(161 161 170 / 0.5) transparent; /* zinc-400 */
+}
+
+@media (prefers-color-scheme: dark) {
+  * {
+    scrollbar-color: rgb(82 82 91 / 0.8) transparent; /* zinc-600 */
+  }
+}
